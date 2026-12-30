@@ -112,6 +112,26 @@
   </picture>
 </a>
 
+## Система
+
+Рабочая машина — **victus-hp**: CachyOS Linux (rolling, Arch-based), niri 26.04 на Wayland, fish и underterm. На ней же пишется Linux-порт oobliterated: CLI и TUI на Bun, десктоп на Rune и запуск под Wine.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Miramaruna/Miramaruna/main/assets/system-term-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Miramaruna/Miramaruna/main/assets/system-term-light.svg">
+    <img src="https://raw.githubusercontent.com/Miramaruna/Miramaruna/main/assets/system-term-light.svg" alt="Терминал victus-hp: fastfetch на CachyOS Linux — niri 26.04, fish, Intel Core i5-13420H, NVIDIA GeForce RTX 4050, 15.24 GiB RAM, 144 Hz" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Miramaruna/Miramaruna/main/assets/system-stats-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Miramaruna/Miramaruna/main/assets/system-stats-light.svg">
+    <img src="https://raw.githubusercontent.com/Miramaruna/Miramaruna/main/assets/system-stats-light.svg" alt="Характеристики victus-hp: CachyOS Linux, kernel 7.3.8-bore-lto, niri 26.04, fish, Intel Core i5-13420H, RTX 4050, 15.2 GiB RAM, 144 Hz" width="100%">
+  </picture>
+</p>
+
 ## GitHub в цифрах
 
 <p align="center">

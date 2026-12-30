@@ -17,23 +17,11 @@
 ## Стек
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C-1e293b?style=flat-square&logo=c&logoColor=a8b9cc" alt="C">
-  <img src="https://img.shields.io/badge/Python-1e293b?style=flat-square&logo=python&logoColor=ffd43b" alt="Python">
-  <img src="https://img.shields.io/badge/Java-1e293b?style=flat-square&logo=openjdk&logoColor=f89820" alt="Java">
-  <img src="https://img.shields.io/badge/JavaScript-1e293b?style=flat-square&logo=javascript&logoColor=f7df1e" alt="JavaScript">
-  <img src="https://img.shields.io/badge/HTML5-1e293b?style=flat-square&logo=html5&logoColor=e34f26" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1e293b?style=flat-square&logo=css3&logoColor=1572b6" alt="CSS3">
-  <br>
-  <img src="https://img.shields.io/badge/Django-1e293b?style=flat-square&logo=django&logoColor=44b78b" alt="Django">
-  <img src="https://img.shields.io/badge/Flask-1e293b?style=flat-square&logo=flask&logoColor=ffffff" alt="Flask">
-  <img src="https://img.shields.io/badge/aiogram-1e293b?style=flat-square&logo=telegram&logoColor=26a5e4" alt="aiogram">
-  <img src="https://img.shields.io/badge/PostgreSQL-1e293b?style=flat-square&logo=postgresql&logoColor=4169e1" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Redis-1e293b?style=flat-square&logo=redis&logoColor=dc382d" alt="Redis">
-  <img src="https://img.shields.io/badge/Celery-1e293b?style=flat-square&logo=celery&logoColor=66bb6a" alt="Celery">
-  <img src="https://img.shields.io/badge/Docker-1e293b?style=flat-square&logo=docker&logoColor=2496ed" alt="Docker">
-  <img src="https://img.shields.io/badge/Linux-1e293b?style=flat-square&logo=linux&logoColor=fcc624" alt="Linux">
-  <img src="https://img.shields.io/badge/Git-1e293b?style=flat-square&logo=git&logoColor=f05032" alt="Git">
-  <img src="https://img.shields.io/badge/Unity-1e293b?style=flat-square&logo=unity&logoColor=ffffff" alt="Unity">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Miramaruna/Miramaruna/main/assets/stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Miramaruna/Miramaruna/main/assets/stack-light.svg">
+    <img src="https://raw.githubusercontent.com/Miramaruna/Miramaruna/main/assets/stack-light.svg" alt="Стек: C, Python, Java, JavaScript, HTML5, CSS3, Django, Flask, aiogram, PostgreSQL, Redis, Celery, Docker, Linux, Git, Unity" width="100%">
+  </picture>
 </p>
 
 ## Избранные проекты
